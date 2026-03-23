@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "623603994171",
+    "firebase_url": "https://store-5019a-default-rtdb.firebaseio.com",
+    "project_id": "store-5019a",
+    "storage_bucket": "store-5019a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623603994171:android:c170567fb29bc803a0961e",
+        "android_client_info": {
+          "package_name": "com.david.store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL3FxbIWqAgPpNFA4_cZsqcEYiiQ-HDbs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623603994171:android:dd3f33661fe536daa0961e",
+        "android_client_info": {
+          "package_name": "com.example.dr_mattress"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL3FxbIWqAgPpNFA4_cZsqcEYiiQ-HDbs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
